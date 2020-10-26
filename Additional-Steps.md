@@ -166,14 +166,6 @@ input_booleans:
         initial: off
 
 binary_sensor:
-    - platform: mqtt
-      name: ozw_network_status
-      state_topic: OpenZWave/1/status/
-      value_template: >
-          {{ "ON" if value_json.Status in ["driverAwakeNodesQueried", "driverAllNodesQueriedSomeDead", "driverAllNodesQueried"] else "OFF" }}
-      json_attributes_topic: OpenZWave/1/status/
-      device_class: "connectivity"
-
     - platform: template
       sensors:
         allow_automation:
