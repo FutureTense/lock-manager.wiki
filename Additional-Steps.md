@@ -2,7 +2,7 @@
 
 ## [For Easy Mode click here](https://github.com/FutureTense/lock-manager/wiki/Additional-Steps#easy-mode)
 
-Before your lock will respond to automations, you will need to add a couple of things to your existing configuration. The first is you need to add the following `input_booleans`:
+Before your lock will respond to automations, you will need to add a couple of things to your existing configuration. The first is you need to add the following `input_boolean`:
 
 ```
 allow_automation_execution:
@@ -102,7 +102,7 @@ Create a new file in your `packages` directory called `lock-manager-additional.y
 
 ## OZW Package File:
 ```
-input_booleans:
+input_boolean:
     allow_automation_execution:
         name: 'Allow Automation'
         initial: off
@@ -156,7 +156,7 @@ automations:
 
 ## ZWave Package File:
 ```
-input_booleans:
+input_boolean:
     allow_automation_execution:
         name: 'Allow Automation'
         initial: off
