@@ -16,7 +16,7 @@ You need to create an integration for each lock you want to control.  Select Con
 
     explanation here
 4.  Lock Name
-    Give your lock a name that will be used in notifications, e.g. *FrontDoor*
+    Give your lock a name that will be used in notifications, e.g. *frontdoor*
 5.  Door Sensor
 
     If your lock has a sensor that determines if the door is opened/closed, select it here.  The Schlage doesn't have one but you can use a third party sensor or specify any sensor here.
