@@ -1,6 +1,6 @@
 # Additional Setup
 
-## [For Easy Mode click here](https://github.com/FutureTense/lock-manager/wiki/#easy-mode)
+## [For Easy Mode click here](https://github.com/FutureTense/lock-manager/wiki/Additional-Steps#easy-mode)
 
 Before your lock will respond to automations, you will need to add a couple of things to your existing configuration. The first is you need to add the following `input_booleans`:
 
