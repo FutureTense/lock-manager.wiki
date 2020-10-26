@@ -6,28 +6,29 @@ Open HACS and select the Integrations tab.  Click the + icon at the bottom right
 
 You need to create an integration for each lock you want to control.  Select Configuration | Integrations.  Click the + icon at the bottom right and search for **lock-manager** and select it.  The integration UI will prompt you for several values.  Below we are using the default entity names that are created for a Schlage BE469 lock.
 
-1.  Z-wave lock
+1.  **Z-wave lock**
     
     Use the dropdown and select your Z-Wave lock.  The default for Schlage looks like `lock.be469zp_connect_smart_deadbolt_locked`
-2.  Code slots
+2.  **Code slots**
 
     The number of code slots or PINS you want to manage.  The maxinum number is depedant upon your lock.  Don't create more slots than you will actually need, because too many can slow your lovelace UI down.
-3.  Start from code slot #
+3.  **Start from code slot #**
 
-    explanation here
-4.  Lock Name
+    Unless you are using an `ID Brand` lock or a lock where the user codes do not start at slot 1, leave this as the default `1`, otherwise `ID Brand` locks start at around user code 50 due to RFID/Bluetooth/etc codes.
+4.  **Lock Name**
     Give your lock a name that will be used in notifications, e.g. *frontdoor*
-5.  Door Sensor
+5.  **Door Sensor**
 
     If your lock has a sensor that determines if the door is opened/closed, select it here.  The Schlage doesn't have one but you can use a third party sensor or specify any sensor here.
-6.  User Code Sensor
+6.  **User Code Sensor**
 
     This sensor returns the slot number for a user that just entered their lock PIN.  Schlage value: `sensor.be469zp_connect_smart_deadbolt_user_code`
-7.  Access Control Sensor
+7.  **Access Control Sensor**
 
     This sensor returns the command number just executed by the lock.  Schlage value: `sensor.be469zp_connect_smart_deadbolt_access_control`    
-8.  Path to packages directory
+8.  **Path to packages directory**
 
     The default `/config/packages/lock-manager` should suffice.
-9.  OpenZwave support
-    If you are using the OpenZwave implemtation, make sure you check this box.  For the native zwave, leave this unchecked.
+9.  **OpenZwave support**
+
+    If you are using the OpenZwave (`ozw`) implemtation, make sure you check this box.  For the native `zwave`, leave this unchecked.
