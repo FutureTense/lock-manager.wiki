@@ -7,3 +7,4 @@
 
  [Additional-Steps](Additional-Steps)	
 
+ [Lovelace-View](Lovelace-View)
