@@ -7,3 +7,4 @@ homeassistant:
   packages: !include_dir_named packages
 ```
 
+You will also need to create the `packages` directory, it should be in your configuration directory with `configuration.yaml`.
