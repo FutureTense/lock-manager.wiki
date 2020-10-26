@@ -98,7 +98,7 @@ This ensures that your input_boolean.allow_automation_exectuion is turned off at
 
 # Easy Mode
 
-Create a new file in your `packages` directory called `lock-manager-additional.yaml` and add one of the following:
+Create a new file in your `packages` directory called `lock_manager_additional.yaml` and add one of the following:
 
 ## OZW Package File:
 ```
