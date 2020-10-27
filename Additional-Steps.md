@@ -120,11 +120,12 @@ binary_sensor:
       json_attributes_topic: OpenZWave/1/status/
       device_class: "connectivity"
 
+
     - platform: template
       sensors:
-       allow_automation:
-       friendly_name: "Allow Automation"
-       value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"
+      allow_automation:
+        friendly_name: "Allow Automation"
+        value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"   
 
 automation:
     - alias: open_zwave_network_down
@@ -168,9 +169,9 @@ input_boolean:
 binary_sensor:
     - platform: template
       sensors:
-       allow_automation:
-       friendly_name: "Allow Automation"
-       value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"
+      allow_automation:
+        friendly_name: "Allow Automation"
+        value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"    
 
 automation:
     - alias: open_zwave_network_down
@@ -189,10 +190,6 @@ automation:
           event: start
         - platform: event
           event_type: zwave.network_start
-      condition:
-        - condition: state
-          entity_id: binary_sensor.ozw_network_status
-          state: "on"
       action:
         - service: homeassistant.turn_on
           entity_id: input_boolean.allow_automation_execution
