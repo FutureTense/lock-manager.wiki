@@ -122,9 +122,9 @@ binary_sensor:
 
     - platform: template
       sensors:
-        allow_automation:
-        friendly_name: "Allow Automation"
-        value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"
+       allow_automation:
+       friendly_name: "Allow Automation"
+       value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"
 
 automations:
     - alias: open_zwave_network_down
@@ -172,7 +172,7 @@ binary_sensor:
         friendly_name: "Allow Automation"
         value_template: "{{ is_state('input_boolean.allow_automation_execution', 'on') }}"
 
-automations:
+automation:
     - alias: open_zwave_network_down
       initial_state: true
       trigger:
