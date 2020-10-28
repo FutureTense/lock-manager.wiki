@@ -8,9 +8,9 @@ Connected|PIN has been added to the lock and confirmed
 Disconnecting|Code slot is trying to be cleared
 Disconnected|Code slot has been cleared and confirmed
 
-#### Usage
+#### How it works
 
-The application makes heavy usage of binary*sensors. Each code slot in the system has it's own `Status` binary_sensor. Whenever the status of that sensor changes, the application will either \_add* or _remove_ the PIN associated with that slot from the lock. The `Status` sensor takes the results of the following binary_sensors and combines them using the `and` operator. Note, these sensors are not visible in the UI.
+The application makes heavy usage of `binary_sensor`. Each code slot in the system has it's own `Status` `binary_sensor`. Whenever the status of that sensor changes, the application will either **_add_** or **_remove_** the PIN associated with that slot from the lock. The `Status` sensor takes the results of the following binary_sensors and combines them using the `and` operator. Note, these sensors are not visible in the UI.
 
 - Enabled
 - Access Count
