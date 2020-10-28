@@ -6,7 +6,7 @@ Open HACS and select the Integrations tab.  Click the + icon at the bottom right
 
 You need to create an integration for each lock you want to control.  Select Configuration | Integrations.  Click the + icon at the bottom right and search for **lock-manager** and select it.  The integration UI will prompt you for several values.  Below we are using the default entity names that are created for a Schlage BE469 lock.
 
-**Note:** Renaming your entities is not required, but it's recommended to ammend the door name to the end of your entities for your sanity, example: `sensor.be469zp_connect_smart_deadbolt_user_code_backdoor`
+**Note:** Renaming your entities is _**not required**_, but it's _recommended_ to amend the door name to the end of your entities for your sanity, example: `sensor.be469zp_connect_smart_deadbolt_user_code_backdoor`
 
 #### 1.  **Z-wave lock**
     
