@@ -8,6 +8,8 @@ You need to create an integration for each lock you want to control.  Select Con
 
 **Note:** Renaming your entities is _**not required**_, but it's _recommended_ to amend the door name to the end of your entities for your sanity, example: `sensor.be469zp_connect_smart_deadbolt_user_code_backdoor`
 
+***
+
 #### 1.  **Z-wave lock**
     
 Use the dropdown and select your Z-Wave lock.  The default for Schlage looks like `lock.be469zp_connect_smart_deadbolt_locked`, this drop down will only show available lock devices.
