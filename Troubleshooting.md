@@ -9,6 +9,9 @@ The code slots are updated every 5 seconds internally in Home Assistant, this me
 ## Unable to set codes
 This usually occurs due to the `allow_automations` boolean being off. This should only turn off when your ZWave network is down or you've just restarted Home Assistant (only the old `zwave` integration). If it's showing as off, please check the [**Additional Steps**](https://github.com/FutureTense/lock-manager/wiki/Additional-Steps) page for corrections to automations to help resolve this.
 
+## Entity not available messages
+This usually occurs when you haven't added the `packages` configuration to your `configuration.yaml` file. Please [**see the pre-install instructions**](https://github.com/FutureTense/lock-manager/wiki/Pre-Installation-Steps-(IMPORTANT)) on how to do that.
+
 ## Enable Debugging
 This will be needed from time to time to get more data to find out what's going on. Navigate to `Dev-tools` -> `Services` tab in Home Assistant.
 Select the service `logger.set_level` in data enter `custom_components.lock-manager: debug`
