@@ -4,7 +4,7 @@
 
 Before your lock will respond to automations, you will need to add a couple of things to your existing configuration. The first is you need to add the following `input_boolean`:
 
-```
+```yaml
 allow_automation_execution:
   name: 'Allow Automation'
   initial: off
@@ -17,7 +17,7 @@ system_ready:
 
 and you will also need to create these `binary_sensor`
 
-```
+```yaml
 binary_sensor:
  - platform: template
    sensors:
@@ -33,7 +33,7 @@ When Home Assistant starts up, several of this project's automations will be cal
 Add the following to you Home Assistant Automations (not in this project!)
 
 ## OpenZWave Beta Users
-```
+```yaml
 - alias: open_zwave_network_down
   initial_state: true
   trigger:
@@ -61,7 +61,7 @@ Add the following to you Home Assistant Automations (not in this project!)
       entity_id: input_boolean.allow_automation_execution
 ```
 Additionally you'll need an extra `binary_sensor`:
-```
+```yaml
 binary_sensor:
   - platform: mqtt
     name: ozw_network_status
@@ -73,7 +73,7 @@ binary_sensor:
 ```
 
 ## Old ZWave Users:
-```
+```yaml
 - alias: open_zwave_network_down
   initial_state: true
   trigger:
@@ -101,7 +101,7 @@ This ensures that your input_boolean.allow_automation_exectuion is turned off at
 Create a new file in your `packages` directory called `lock_manager_additional.yaml` and add one of the following:
 
 ## OZW Package File:
-```
+```yaml
 input_boolean:
     allow_automation_execution:
         name: 'Allow Automation'
@@ -156,7 +156,7 @@ automation:
 ```
 
 ## ZWave Package File:
-```
+```yaml
 input_boolean:
     allow_automation_execution:
         name: 'Allow Automation'
