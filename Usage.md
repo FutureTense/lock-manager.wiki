@@ -1,3 +1,13 @@
+### PIN Status
+This sensor will show you the status as decribed below of the state of the PIN in regards to the lock and Home Assistant.
+
+Status|Meaning
+---|---
+Connecting|PIN is trying to be added to the lock
+Connected|PIN has been added to the lock and confirmed
+Disconnecting|Code slot is trying to be cleared
+Disconnected|Code slot has been cleared and confirmed
+
 #### Usage
 
 The application makes heavy usage of binary*sensors. Each code slot in the system has it's own `Status` binary_sensor. Whenever the status of that sensor changes, the application will either \_add* or _remove_ the PIN associated with that slot from the lock. The `Status` sensor takes the results of the following binary_sensors and combines them using the `and` operator. Note, these sensors are not visible in the UI.
