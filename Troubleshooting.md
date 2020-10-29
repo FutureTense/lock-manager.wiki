@@ -14,5 +14,5 @@ This usually occurs when you haven't added the `packages` configuration to your 
 
 ## Enable Debugging
 This will be needed from time to time to get more data to find out what's going on. Navigate to `Dev-tools` -> `Services` tab in Home Assistant.
-Select the service `logger.set_level` in data enter `custom_components.lock-manager: debug`
+Select the service `logger.set_level` in data enter `custom_components.lock-manager: debug` and press `Call Service`.
 Your log will now start showing debug data in the Home Assistant log.
