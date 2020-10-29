@@ -9,6 +9,9 @@ You need to create an integration for each lock you want to control.  Select Con
 **Note:** Renaming your entities is _**not required**_, but it's _recommended_ to amend the door name to the end of your entities for your sanity, example: `sensor.be469zp_connect_smart_deadbolt_user_code_backdoor`
 
 ***
+## What you'll see
+
+<img src="https://github.com/FutureTense/lock-manager/raw/master/docs/integration_screen_wiki.png" alt="Integration Screen" />
 
 #### 1.  **Z-wave lock**
     
