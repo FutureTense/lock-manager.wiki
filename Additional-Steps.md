@@ -186,8 +186,6 @@ automation:
     - alias: open_zwave_network_up
       initial_state: true
       trigger:
-        - platform: homeassistant
-          event: start
         - platform: event
           event_type: zwave.network_start
       action:
