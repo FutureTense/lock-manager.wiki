@@ -187,7 +187,7 @@ automation:
       initial_state: true
       trigger:
         - platform: event
-          event_type: zwave.network_start
+          event_type: zwave.network_ready
       action:
         - service: homeassistant.turn_on
           entity_id: input_boolean.allow_automation_execution
