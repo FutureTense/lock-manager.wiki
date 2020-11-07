@@ -188,6 +188,10 @@ automation:
       trigger:
         - platform: event
           event_type: zwave.network_complete
+        - platform: event
+          event_type: zwave.network_ready
+        - platform: event
+          event_type: zwave.network_complete_some_dead
       action:
         - service: homeassistant.turn_on
           entity_id: input_boolean.allow_automation_execution
