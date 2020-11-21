@@ -3,7 +3,7 @@
 
  [Pre-Installation-Steps-(IMPORTANT)](Pre-Installation-Steps-(IMPORTANT))
 
- [Installation](Installation)	
+ [Installation](https://github.com/FutureTense/lock-manager/wiki/Install-the-lock-manager-integration)
 
  [Lovelace-View](Lovelace-View)
 
