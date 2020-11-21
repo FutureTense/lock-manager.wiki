@@ -6,7 +6,7 @@
 <!---
  [Installation](https://github.com/FutureTense/lock-manager/wiki/Install-the-lock-manager-integration)
 --->
- [Installation](Install-the-lock-manager-integration)
+ [Installing the integration](Install-the-lock-manager-integration)
 
  [Lovelace-View](Lovelace-View)
 
