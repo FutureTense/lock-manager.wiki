@@ -17,8 +17,8 @@ We have found the best way to add these entities and associated automations is t
 
 ## OZW Package File:
 
-[assets/lock_manager_additional_yaml/ozw.yaml](../../blob/master/assets/lock_manager_additional_yaml/ozw.yaml)
+[assets/lock_manager_additional_yaml/ozw.yaml](https://github.com/FutureTense/lock-manager/blob/master/assets/lock_manager_additional_yaml/ozw.yaml)
 
 ## ZWave Package File:
 
-[assets/lock_manager_additional_yaml/zwave.yaml](../../blob/master/assets/lock_manager_additional_yaml/zwave.yaml)
+[assets/lock_manager_additional_yaml/zwave.yaml](https://github.com/FutureTense/lock-manager/blob/master/assets/lock_manager_additional_yaml/zwave.yaml)
