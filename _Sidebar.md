@@ -5,8 +5,6 @@
 
  [Installation](Installation)	
 
- [Additional-Steps](Additional-Steps)	
-
  [Lovelace-View](Lovelace-View)
 
  [Notification-Example-Script](Notification-Example-Script)
