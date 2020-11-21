@@ -30,7 +30,7 @@ binary_sensor:
 
 When Home Assistant starts up, several of this project's automations will be called, which if you have notifications on will send unnecessary notifications. The allow_automations boolean will prevent those automations from firing. However, in order for this to work you still need to add a few more things.
 
-Add the following to you Home Assistant Automations (not in this project!)
+Add the following to your Home Assistant Automations.  Do not add them to this project as they will get removed on the next update!
 
 ## OpenZWave Beta Users
 ```yaml
